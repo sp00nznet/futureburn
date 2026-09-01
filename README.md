@@ -6,6 +6,8 @@ A free, modern, open-source CD/DVD burner for **Windows 11**. Both a command-lin
 
 A passion project that grew teeth.
 
+Sister project to [bulkhead](https://github.com/sp00nznet/bulkhead), [pstfree](https://github.com/sp00nznet/pstfree) and [vncfree](https://github.com/sp00nznet/vncfree) — same attitude: find the Windows payware, read the published spec it is hiding behind, give it away. [Why](PHILOSOPHY.md).
+
 ---
 
 ## What works today
@@ -199,6 +201,18 @@ Pull requests welcome. Issues welcome. If you have a quirky drive that doesn't w
 If you build a feature, please match the existing tone in code comments — explanatory where the *why* isn't obvious (especially for SCSI/COM/IMAPI quirks) and otherwise let the names speak.
 
 ---
+
+## The sister projects
+
+| | |
+|---|---|
+| [bulkhead](https://github.com/sp00nznet/bulkhead) | Block-level backup, recovery and certified secure erase for Windows. |
+| [pstfree](https://github.com/sp00nznet/pstfree) | Read, export and repair Outlook PST/OST files without Outlook. |
+| [vncfree](https://github.com/sp00nznet/vncfree) | A VNC client and server with no subscription and no ad-gated download. |
+
+Same method every time: read the published spec, call the OS API that is
+already there, ship one executable, MIT. Why that is worth doing at all is
+written down in **[PHILOSOPHY.md](PHILOSOPHY.md)**.
 
 ## License
 
