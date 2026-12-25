@@ -2234,9 +2234,8 @@ static int LightScribeInfo()
         Console.WriteLine();
         Console.WriteLine($"  LightScribe runtime not available: {ex.Message}");
         Console.WriteLine();
-        Console.WriteLine("  Install the LightScribe System Software (LSS) — the runtime");
-        Console.WriteLine("  is preserved on archive.org since HP killed the project in 2013:");
-        Console.WriteLine("    https://archive.org/details/lightscribesystemsoftwareversion1.18.11.1");
+        Console.WriteLine("  Install the LightScribe System Software (LSS) from your drive's or");
+        Console.WriteLine("  PC's own software disc. HP ended the project in 2013.");
         Console.WriteLine("  After install, the LightScribeService Windows service should start");
         Console.WriteLine("  automatically and LSPrintAPI.dll should appear at:");
         Console.WriteLine("    C:\\Program Files (x86)\\Common Files\\LightScribe\\LSPrintAPI.dll");
